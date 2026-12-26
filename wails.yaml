@@ -26,6 +26,8 @@ windows:
 linux:
   formats: [deb, rpm, archlinux, appimage]
 packages:
+  nsis:
+    install_scope: user
   dmg:
     background: build/darwin/dmg-background.png
   deb:
