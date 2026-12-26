@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://v3.wails.io/schemas/wails.v3.json
+version: 3
+project:
+  name: myapp
+  product_name: myapp
+  identifier: cn.awesee.myapp
+  version: 0.1.0
+  binary_name: myapp
+  company: awesee
+  description: A myapp application
+  copyright: © 2026, awesee
+  comments: This is a comment
+  native: true
+  icon: build/appicon.png
+frontend:
+  disabled: true
+build:
+  output: bin
+dev:
+  watch: ['**/*.go', go.mod, go.sum, wails.yaml]
+darwin:
+  minimum_version: "13.0"
+  formats: [dmg]
+windows:
+  formats: [nsis]
+linux:
+  formats: [deb, rpm, archlinux, appimage]
+packages:
+  dmg:
+    background: build/darwin/dmg-background.png
+  deb:
+    maintainer: awesee <awesee@163.com>
+  rpm:
+    maintainer: awesee <awesee@163.com>
+  archlinux:
+    maintainer: awesee <awesee@163.com>
