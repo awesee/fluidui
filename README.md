@@ -1,4 +1,4 @@
-# myapp
+# FluidUI
 
 A native Wails application written by hand in Go: a complete FluidUI demo in one
 window. Wails draws every widget on the GPU, with no web frontend, no `views/`
