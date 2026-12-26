@@ -116,13 +116,13 @@ wails3 package
 
 This makes a production build you can hand to someone, in `bin/`:
 
-- macOS: `myapp.app`, signed ad hoc. Try it with `open bin/myapp.app`.
+- macOS: `FluidUI.app`, signed ad hoc. Try it with `open bin/FluidUI.app`.
   Someone you send it to sees "Not Opened", with only Move to Trash and Done. System
   Settings > Privacy & Security then lists it with an Open Anyway button, which has not
   been tested. The real answer is a Developer ID certificate and notarization: put them
   under `signing` and `notarization` in the `darwin` block of `wails.yaml`, then run
   `wails3 sign`.
-- Windows: `myapp.exe`, and an installer made in Go. Both carry the icon and
+- Windows: `FluidUI.exe`, and an installer made in Go. Both carry the icon and
   version. NSIS is needed only for what only NSIS does, such as your own installer script.
 - Linux: `.deb`, `.rpm` and Arch packages, which install GTK 4 and WebKitGTK as
   dependencies, and an AppImage that bundles them. The AppImage can only be made on Linux,

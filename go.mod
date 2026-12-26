@@ -1,4 +1,4 @@
-module myapp
+module fluidui
 
 go 1.26.0
 

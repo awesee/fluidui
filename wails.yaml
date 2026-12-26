@@ -1,15 +1,15 @@
 # yaml-language-server: $schema=https://v3.wails.io/schemas/wails.v3.json
 version: 3
 project:
-  name: myapp
-  product_name: myapp
-  identifier: cn.awesee.myapp
+  name: fluidui
+  product_name: FluidUI
+  identifier: cn.awesee.fluidui
   version: 0.1.0
-  binary_name: myapp
+  binary_name: FluidUI
   company: awesee
-  description: A myapp application
+  description: A FluidUI demo application
   copyright: © 2026, awesee
-  comments: This is a comment
+  comments: FluidUI demo application
   native: true
   icon: build/appicon.png
 frontend:
