@@ -4,6 +4,25 @@ A native Wails application written by hand in Go: a complete FluidUI demo in one
 window. Wails draws every widget on the GPU, with no web frontend, no `views/`
 folder and nothing generated. The interface labels are in Chinese.
 
+## Screenshots
+
+The same overview page in the light and dark themes:
+
+| Light | Dark |
+| --- | --- |
+| <img src="docs/screenshots/overview.png" alt="Overview page in the light theme" width="430"> | <img src="docs/screenshots/overview-dark.png" alt="Overview page in the dark theme" width="430"> |
+
+Every page, captured with `wails3 shot`:
+
+| Page | Preview | Page | Preview |
+| --- | --- | --- | --- |
+| 基础控件 Controls | <img src="docs/screenshots/controls.png" alt="Controls page" width="330"> | 表单校验 Forms | <img src="docs/screenshots/forms.png" alt="Forms page" width="330"> |
+| 列表与表格 Lists & tables | <img src="docs/screenshots/lists.png" alt="Lists and tables page" width="330"> | 状态与任务 State & jobs | <img src="docs/screenshots/state.png" alt="State and jobs page" width="330"> |
+| 数据图表 Charts | <img src="docs/screenshots/charts.png" alt="Charts page" width="330"> | 动效与过渡 Motion | <img src="docs/screenshots/motion.png" alt="Motion page" width="330"> |
+| 主题与外观 Look & feel | <img src="docs/screenshots/look.png" alt="Look and feel page" width="330"> | 应用图标 App icon | <img src="build/appicon.svg" alt="Application icon" width="120"> |
+
+The images are in [`docs/screenshots/`](docs/screenshots/). Click one to open it at full size.
+
 ## What the demo shows
 
 The sidebar switches between eight pages, and the footer holds switches for dark
